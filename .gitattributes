@@ -1,0 +1,4 @@
+# This repository holds generated build output (Blazor WebAssembly) served by GitHub Pages.
+# Store every file byte-for-byte: no line-ending conversion, so file contents keep
+# matching the integrity hashes in _framework/blazor.boot.json.
+* -text
