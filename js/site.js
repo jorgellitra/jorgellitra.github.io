@@ -31,6 +31,20 @@ window.portfolio = {
     },
     scrollTop() {
         window.scrollTo({ top: 0, behavior: 'instant' });
+    },
+    // Site language ("en" | "es"): the saved choice, else the browser language. Used by LanguageService.
+    getLang() {
+        let lang = null;
+        try { lang = localStorage.getItem('lang'); } catch (e) {}
+        if (lang !== 'es' && lang !== 'en') {
+            lang = (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en';
+        }
+        document.documentElement.lang = lang;
+        return lang;
+    },
+    setLang(lang) {
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        document.documentElement.lang = lang;
     }
 };
 

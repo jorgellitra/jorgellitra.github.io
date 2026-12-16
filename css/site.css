@@ -16,6 +16,19 @@ html { scroll-behavior: smooth; }
 .nav-back:hover { color: var(--color-accent); }
 /* Link to the other version of the portfolio (backend ↔ games). */
 .site-nav .nav-alt { display: inline-flex; align-items: center; gap: 6px; color: var(--color-accent-300); }
+/* ES | EN language switch (SiteNav). */
+.lang-toggle {
+    display: inline-flex; padding: 2px; gap: 2px;
+    border: 1px solid var(--color-divider); border-radius: 999px;
+}
+.lang-toggle button {
+    font: 600 11px var(--font-body), sans-serif; letter-spacing: .04em;
+    padding: 4px 9px; border: 0; border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--color-neutral-300);
+    transition: background .15s, color .15s;
+}
+.lang-toggle button:hover { color: var(--color-accent); }
+.lang-toggle button.active { background: var(--color-accent); color: var(--color-bg); }
 
 /* — home hero — */
 .hero { display: flex; gap: 56px; align-items: center; padding: 64px 56px 48px; }
