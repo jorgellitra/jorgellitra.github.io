@@ -1,15 +1,15 @@
 {
   "mainAssemblyName": "Portfolio",
   "resources": {
-    "hash": "sha256-KmHrUSZ+c4HIz3L5+OIGtw0ZPH3serARSQygvutovKo=",
+    "hash": "sha256-0Aiq+Dd2y6TxiMB0IYvGi662ZCL9qQU3VYOM7gd+ABU=",
     "jsModuleNative": {
-      "dotnet.native.js": "sha256-sn/g61GjVPhViOYQDkq1OMlk0eyS9r2Hi0qgU2o0HIU="
+      "dotnet.native.js": "sha256-kl1kEnJ/0kgP6CiBXxh0TGGx8OxEjqiOqEqYEpUL7HE="
     },
     "jsModuleRuntime": {
       "dotnet.runtime.js": "sha256-8TPKoZjPkxn9U2bhn70tBfGFmfwnOXj2CAKmQl5+oJ4="
     },
     "wasmNative": {
-      "dotnet.native.wasm": "sha256-7D8gTSSkvJS3o/A75EM28/08/yQTQOpO2QBau/VdqHY="
+      "dotnet.native.wasm": "sha256-kZohHYsRogTCw17ipJhrzv1NN0wx4xpsT1ZSmYHPaHA="
     },
     "icu": {
       "icudt_CJK.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -43,12 +43,12 @@
       "System.Private.Uri.wasm": "sha256-YRQCLOUHvjnOCDPPmVdp3ezDGRijRYBFjGf1c1da8MQ=",
       "System.Runtime.InteropServices.JavaScript.wasm": "sha256-KiJxa6wkvatNKur6q4ZSOVO3O04kh6HlQ0c7yyKnhrM=",
       "System.Runtime.InteropServices.wasm": "sha256-GQ4OlFR5qCEZisMRgjwY59LnZdHghZLWN4qJSHgc53w=",
-      "System.Runtime.wasm": "sha256-AaUbdW7SE1vz8XTfe23bYwOk/WL8k075aTC/5DfChig=",
+      "System.Runtime.wasm": "sha256-gRHnxEGqlFSq2c7+LtrdB5ggTS/rTYtmhxm/k+oJ/xE=",
       "System.Text.Encodings.Web.wasm": "sha256-UGsgUZV3Er8ms7Aw6V+HTiVBhBRFgOzwLTK1Bm+nTGk=",
       "System.Text.Json.wasm": "sha256-2uX7GxTvQ2oMynwAqZJOjTeb1uKdNYBmq3GqVrd3XzY=",
       "System.Text.RegularExpressions.wasm": "sha256-6lTM5rK99dTveKD7N9enrJEr67CxhLZgBg3Jkk0mIgo=",
       "System.Private.CoreLib.wasm": "sha256-Vu1T2JVcKFQxj0wxy3dcdmqufMtqu429BPhh+WZsKJY=",
-      "Portfolio.wasm": "sha256-LbABj6igRAEmJvzdQDhqhy2s1hN2xTvX90/o96HgYsU="
+      "Portfolio.wasm": "sha256-cFNrCxiAZ5gxOHy0NZke6eo13xTANmUaMjCQkB+KFmI="
     }
   },
   "cacheBootResources": true,
